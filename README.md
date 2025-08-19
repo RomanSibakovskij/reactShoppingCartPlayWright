@@ -1,6 +1,6 @@
 # reactShoppingCartPlayWright
 
-Simple Playwright test suite on basic product addition to cart/update product quantity in-cart/product removal from cart/addition to checkout,
+Simple Playwright test suite on basic product addition to cart/update product quantity in-cart/product removal from cart/addition to checkout. Addition to checkout feature seems to be non-operational (button doesn't do anything on-click, tests throw errors on that).
 
 #Tech Requirements:
 
@@ -44,3 +44,4 @@ Simple Playwright test suite on basic product addition to cart/update product qu
 
 1.	// Test 004 -> add single product ("Sony Lens") to check out test (the addition to check out has failed, test has failed)
 2.	// Test 004a -> add multiple products ("Sony Lens", "Canon 1500D", "Canon EOS", "Nikon Z 50") to check out test (the addition to check out has failed, test has failed)
+
