@@ -52,7 +52,7 @@
                         <include>**/*Test.java</include>
                         <include>**/*Tests.java</include>
                     </includes>
-                    <testSourceDirectory>src/test/java/cz/simploshop/demo</testSourceDirectory>
+                    <testSourceDirectory>src/test/java/app/netlify/project/cart/shopping/react</testSourceDirectory>
                 </configuration>
             </plugin>
         </plugins>
